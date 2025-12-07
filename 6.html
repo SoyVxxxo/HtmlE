@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>6. Contenedores y Estructuración Semántica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Contenedores y Estructuración Semántica</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html" class="active">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>6. Etiquetas de Contenedores y Estructuración Semántica</h2>
+    <p>
+      Con la llegada de HTML5 se incorporaron numerosas etiquetas semánticas para dividir el contenido en zonas reconocibles y facilitar el desarrollo estructurado y accesible.
+    </p>
+
+    <h3>6.1 Contenedores Genéricos</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Ejemplo de Sintaxis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;div&gt;</td>
+          <td>Contenedor genérico sin significado propio</td>
+          <td>id, class, style</td>
+          <td>&lt;div class="seccion"&gt;&lt;/div&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;span&gt;</td>
+          <td>Contenedor en línea sin semántica</td>
+          <td>id, class, style</td>
+          <td>&lt;span class="palabra"&gt;Texto&lt;/span&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      &lt;div&gt; es útil para agrupar grandes bloques.  
+      &lt;span&gt;, siendo en línea, permite aplicar estilos o captar eventos a fragmentos concretos de texto.  
+      Ejemplos clásicos incluyen paneles, columnas, tarjetas, etc.
+    </p>
+
+    <h3>6.2 Seccionamiento Semántico</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Ejemplo de Sintaxis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;main&gt;</td>
+          <td>Contenido principal de la página</td>
+          <td>id, class</td>
+          <td>&lt;main&gt;Contenido&lt;/main&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;section&gt;</td>
+          <td>División temática o sección independiente</td>
+          <td>id, class, aria-label</td>
+          <td>&lt;section&gt;&lt;h2&gt;Blog&lt;/h2&gt;...&lt;/section&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;article&gt;</td>
+          <td>Contenido autocontenible (artículo, entrada)</td>
+          <td>id, class, aria-label</td>
+          <td>&lt;article&gt;&lt;h3&gt;Noticia&lt;/h3&gt;...&lt;/article&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;header&gt;</td>
+          <td>Encabezado introductorio de una zona</td>
+          <td>id, class, aria-label</td>
+          <td>&lt;header&gt;&lt;h1&gt;Título&lt;/h1&gt;&lt;/header&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;footer&gt;</td>
+          <td>Pie de página/zona o sección</td>
+          <td>id, class, aria-label</td>
+          <td>&lt;footer&gt;Derechos reservados&lt;/footer&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;aside&gt;</td>
+          <td>Contenido complementario</td>
+          <td>id, class, aria-label</td>
+          <td>&lt;aside&gt;Publicidad&lt;/aside&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Estas etiquetas otorgan estructura lógica y favorecen la navegación interna, el SEO y la accesibilidad.  
+      &lt;main&gt; suele ser único por documento y alberga el contenido más importante.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="5.html">Anterior</a>|
+      <a href="6.html">Inicio</a>|
+      <a href="7.html">Siguiente</a>|
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

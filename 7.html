@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>7. Formularios e Interacción del Usuario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Formularios e Interacción del Usuario</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="1.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html" class="active">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>7. Etiquetas de Formularios e Interacción del Usuario</h2>
+    <p>
+      HTML provee un robusto conjunto de etiquetas para crear formularios que recolectan información del usuario, abarcando desde inputs sencillos hasta controles ricos y de validación.
+    </p>
+
+    <h3>7.1 Estructura Fundamental del Formulario</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;form&gt;</td><td>Crea un formulario interactivo</td><td>action, method, enctype, autocomplete, target</td><td>&lt;form action="/enviar" method="post"&gt;&lt;/form&gt;</td></tr>
+        <tr><td>&lt;fieldset&gt;</td><td>Agrupa elementos relacionados</td><td>disabled, name, id</td><td>&lt;fieldset&gt;&lt;legend&gt;Datos&lt;/legend&gt;...&lt;/fieldset&gt;</td></tr>
+        <tr><td>&lt;legend&gt;</td><td>Leyenda o título explicativo del fieldset</td><td>id, class</td><td>&lt;legend&gt;Información personal&lt;/legend&gt;</td></tr>
+        <tr><td>&lt;label&gt;</td><td>Etiqueta descriptiva para un campo</td><td>for, id, class</td><td>&lt;label for="email"&gt;Correo:&lt;/label&gt;</td></tr>
+        <tr><td>&lt;input&gt;</td><td>Campo de entrada (texto, checkbox, radio, etc.)</td><td>type, name, value, placeholder, required, readonly, minlength, maxlength, checked, disabled</td><td>&lt;input type="email" name="correo" required&gt;</td></tr>
+        <tr><td>&lt;button&gt;</td><td>Botón interactivo</td><td>type, disabled, name, value</td><td>&lt;button type="submit"&gt;Enviar&lt;/button&gt;</td></tr>
+        <tr><td>&lt;select&gt;</td><td>Lista desplegable</td><td>name, multiple, required, disabled</td><td>&lt;select name="pais"&gt;...&lt;/select&gt;</td></tr>
+        <tr><td>&lt;optgroup&gt;</td><td>Agrupa opciones dentro de un select</td><td>label, disabled</td><td>&lt;optgroup label="Europa"&gt;...&lt;/optgroup&gt;</td></tr>
+        <tr><td>&lt;option&gt;</td><td>Opción individual en un select</td><td>value, selected, disabled</td><td>&lt;option value="es"&gt;España&lt;/option&gt;</td></tr>
+        <tr><td>&lt;textarea&gt;</td><td>Área de texto multilínea</td><td>name, rows, cols, placeholder, maxlength, minlength, required, disabled</td><td>&lt;textarea name="comentario"&gt;&lt;/textarea&gt;</td></tr>
+        <tr><td>&lt;output&gt;</td><td>Muestra resultados de cálculo</td><td>for, name, form</td><td>&lt;output id="total"&gt;&lt;/output&gt;</td></tr>
+        <tr><td>&lt;datalist&gt;</td><td>Opciones sugeridas para input (list)</td><td>id</td><td>&lt;datalist id="nombres"&gt;&lt;option ...&gt;&lt;/datalist&gt;</td></tr>
+        <tr><td>&lt;keygen&gt;</td><td>Generador de par clave/privada (obsoleto)</td><td>name, challenge</td><td>&lt;keygen name="seguridad"&gt;</td></tr>
+        <tr><td>&lt;progress&gt;</td><td>Barra de progreso visual</td><td>value, max</td><td>&lt;progress value="70" max="100"&gt;&lt;/progress&gt;</td></tr>
+        <tr><td>&lt;meter&gt;</td><td>Medidor visual de valores en rango</td><td>value, min, max, low, high, optimum</td><td>&lt;meter value="7" min="0" max="10"&gt;&lt;/meter&gt;</td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      La correcta semantización y relacionamiento entre &lt;label&gt; e &lt;input&gt; mediante el atributo <code>for</code> mejora la accesibilidad.  
+      A su vez, &lt;fieldset&gt; y &lt;legend&gt; favorecen formularios extensos y organizados.  
+      Los campos de entrada (&lt;input&gt;) admiten decenas de tipos (<em>text, email, date, number</em>, etc.), cada uno con sus particularidades y atributos adicionales exclusivos.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="6.html">Anterior</a>|
+      <a href="7.html">Inicio</a>|
+      <a href="8.html">Siguiente</a>|
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

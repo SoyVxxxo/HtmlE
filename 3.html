@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3. Etiquetas Multimedia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas Multimedia</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html" class="active">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>3. Etiquetas Multimedia</h2>
+    <p>
+      HTML incorpora elementos multimedia para enriquecer la experiencia de usuario con imágenes, audio, video e incluso gráficos vectoriales, ampliando la interactividad y dinamismo de las páginas web.
+    </p>
+
+    <h3>3.1 Imágenes y Gráficos</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;img&gt;</td><td>Inserta imágenes</td><td>src, alt, width, height, title, loading</td><td>&lt;img src="imagen.jpg" alt="Descripción"&gt;</td></tr>
+        <tr><td>&lt;figure&gt;</td><td>Agrupa elementos gráficos con descripción</td><td>id, class</td><td>&lt;figure&gt;&lt;img ...&gt;&lt;figcaption&gt;Descripción&lt;/figcaption&gt;&lt;/figure&gt;</td></tr>
+        <tr><td>&lt;figcaption&gt;</td><td>Descripción de un gráfico/imágen</td><td>id, class</td><td>&lt;figcaption&gt;Pie de foto&lt;/figcaption&gt;</td></tr>
+        <tr><td>&lt;svg&gt;</td><td>Inserta gráficos vectoriales SVG</td><td>width, height, viewBox</td><td>&lt;svg width="100" height="100"&gt;...&lt;/svg&gt;</td></tr>
+      </tbody>
+    </table>
+    <p>
+      La etiqueta &lt;img&gt; es indispensable, pero debe acompañarse siempre del atributo <em>alt</em> para accesibilidad y SEO.  
+      &lt;figure&gt; y &lt;figcaption&gt; aportan estructura semántica a las imágenes y otros elementos visuales, recomendados para figuras con leyenda.  
+      &lt;svg&gt; se emplea tanto para íconos como gráficos interactivos escalables.
+    </p>
+
+    <h3>3.2 Audio y Video</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;audio&gt;</td><td>Reproduce archivos de audio</td><td>src, controls, autoplay, loop, muted</td><td>&lt;audio src="audio.mp3" controls&gt;&lt;/audio&gt;</td></tr>
+        <tr><td>&lt;video&gt;</td><td>Inserta y reproduce archivos de video</td><td>src, controls, width, height, autoplay, loop, poster, muted</td><td>&lt;video src="video.mp4" controls&gt;&lt;/video&gt;</td></tr>
+        <tr><td>&lt;source&gt;</td><td>Fuente alternativa para audio o video</td><td>src, type</td><td>&lt;source src="audio.ogg" type="audio/ogg"&gt;</td></tr>
+        <tr><td>&lt;track&gt;</td><td>Subtítulos, descripciones de video</td><td>kind, src, srclang, label</td><td>&lt;track kind="subtitles" src="subs.vtt" srclang="es" label="Español"&gt;</td></tr>
+      </tbody>
+    </table>
+    <p>
+      El uso de &lt;audio&gt; y &lt;video&gt; permite reproducir elementos multimedia de manera nativa y personalizada.  
+      &lt;source&gt; facilita soportar múltiples formatos para mayor compatibilidad y &lt;track&gt; introduce subtítulos y descripciones, esenciales para la accesibilidad.
+    </p>
+
+    <h3>3.3 Otros Elementos Multimedia</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;canvas&gt;</td><td>Área de dibujo programable (2D/3D)</td><td>width, height, id</td><td>&lt;canvas id="miLienzo" width="200" height="200"&gt;&lt;/canvas&gt;</td></tr>
+        <tr><td>&lt;map&gt;</td><td>Define un mapa de imagen</td><td>name, id</td><td>&lt;map name="mapa"&gt;&lt;area ...&gt;&lt;/map&gt;</td></tr>
+        <tr><td>&lt;area&gt;</td><td>Zona interactiva de un mapa de imagen</td><td>shape, coords, href, alt</td><td>&lt;area shape="rect" coords="34,44,270,350" href="enlace.html" alt="Zona"&gt;</td></tr>
+        <tr><td>&lt;embed&gt;</td><td>Insercción genérica de contenido externo</td><td>src, type, width, height</td><td>&lt;embed src="archivo.pdf" type="application/pdf"&gt;</td></tr>
+        <tr><td>&lt;object&gt;</td><td>Inserta objetos externos (multimedia, applets)</td><td>data, type, width, height</td><td>&lt;object data="archivo.swf" type="application/x-shockwave-flash"&gt;&lt;/object&gt;</td></tr>
+        <tr><td>&lt;param&gt;</td><td>Parámetros para objetos externos</td><td>name, value</td><td>&lt;param name="autoplay" value="true"&gt;</td></tr>
+      </tbody>
+    </table>
+    <p>
+      &lt;canvas&gt; es vital para aplicaciones web interactivas y juegos en navegador.  
+      Los mapas de imagen (&lt;map&gt; y &lt;area&gt;) ofrecen zonas clicables sobre imágenes, muy usadas en interfaces avanzadas o infografías.  
+      &lt;embed&gt;, &lt;object&gt; y &lt;param&gt; permiten integrar archivos de múltiples tipos, aunque algunos formatos antiguos pierden relevancia ante estándares más recientes.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="2.html">Anterior</a>|
+      <a href="3.html">Inicio</a>|
+      <a href="4.html">Siguiente</a>|
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

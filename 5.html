@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Listas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Listas en HTML</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html" class="active">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>5. Listas</h2>
+    <p>
+      Las listas son formas estructuradas de presentar información agrupada. HTML distingue tres tipos principales: desordenadas, ordenadas y de definición.
+    </p>
+
+    <h3>5.1 Listas Ordenadas y Desordenadas</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Ejemplo de Sintaxis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;ul&gt;</td>
+          <td>Lista desordenada (viñetas)</td>
+          <td>id, class</td>
+          <td>&lt;ul&gt;&lt;li&gt;Ítem&lt;/li&gt;&lt;/ul&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;ol&gt;</td>
+          <td>Lista ordenada (números o letras)</td>
+          <td>type, start, reversed, id, class</td>
+          <td>&lt;ol&gt;&lt;li&gt;Ítem&lt;/li&gt;&lt;/ol&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;li&gt;</td>
+          <td>Elemento de lista</td>
+          <td>value, id, class</td>
+          <td>&lt;li&gt;Elemento&lt;/li&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      La etiqueta &lt;ul&gt; muestra ítems sin orden específico; &lt;ol&gt; presenta secuencias o pasos, admite atributos para tipo de numeración y comienzo.  
+      &lt;li&gt; es común a ambas, marcando elementos individuales.
+    </p>
+
+    <h3>5.2 Listas de Definición</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Ejemplo de Sintaxis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;dl&gt;</td>
+          <td>Lista de definiciones/glosario</td>
+          <td>id, class</td>
+          <td>&lt;dl&gt;&lt;dt&gt;Término&lt;/dt&gt;&lt;dd&gt;Definición&lt;/dd&gt;&lt;/dl&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;dt&gt;</td>
+          <td>Elemento de término en una definición</td>
+          <td>id, class</td>
+          <td>&lt;dt&gt;HTML&lt;/dt&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;dd&gt;</td>
+          <td>Elemento de descripción</td>
+          <td>id, class</td>
+          <td>&lt;dd&gt;Lenguaje de marcaje web&lt;/dd&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      Los glosarios o listas descriptivas se gestionan con &lt;dl&gt;, junto a &lt;dt&gt; (definición) y &lt;dd&gt; (explicación), esenciales para vocabularios técnicos o diccionarios dentro de una web.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="4.html">Anterior</a>|
+      <a href="5.html">Inicio</a>|
+      <a href="6.html">Siguiente</a>|
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

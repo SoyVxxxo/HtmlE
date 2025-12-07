@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Etiquetas de Navegación y Enlaces</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas de Navegación y Enlaces</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html" class="active">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>4. Etiquetas de Navegación y Enlaces</h2>
+    <p>
+      Estas etiquetas configuran la conectividad y movilidad dentro de los sitios web, una parte esencial de la experiencia de usuario y la arquitectura de la información.
+    </p>
+
+    <h3>4.1 Enlaces y Navegación</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;a&gt;</td>
+          <td>Inserta un hipervínculo</td>
+          <td>href, target, rel, download, title</td>
+          <td>&lt;a href="pagina.html" target="_blank"&gt;Enlace&lt;/a&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;nav&gt;</td>
+          <td>Agrupa bloques de enlaces de navegación</td>
+          <td>id, class, aria-label</td>
+          <td>&lt;nav&gt;&lt;a ...&gt;&lt;/a&gt;&lt;/nav&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      La etiqueta &lt;a&gt; es la usada para enlaces internos y externos, admitiendo multitud de atributos para controlar su comportamiento: abrir en otra pestaña (<code>target="_blank"</code>), descargar archivos (<code>download</code>), indicar relación con el destino (<code>rel="noopener"</code>).  
+      &lt;nav&gt; delimita menús o conjuntos principales de navegación, optimizando tanto la usabilidad como la interpretación por tecnologías de asistencia.
+    </p>
+
+    <h3>4.2 Menús y Ancla</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Ejemplo de Sintaxis</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;menu&gt;</td>
+          <td>Menú de comandos/navegación (experimental)</td>
+          <td>type, label, id</td>
+          <td>&lt;menu type="toolbar"&gt;&lt;li&gt;Opción&lt;/li&gt;&lt;/menu&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;menuitem&gt;</td>
+          <td>Opciones individuales dentro del menú</td>
+          <td>type, label, icon, checked</td>
+          <td>&lt;menuitem label="Copiar" icon="icon.png"&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;dfn&gt;</td>
+          <td>Definición de término</td>
+          <td>id, class, title</td>
+          <td>&lt;dfn title="Cascading Style Sheets"&gt;CSS&lt;/dfn&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;address&gt;</td>
+          <td>Información de contacto</td>
+          <td>id, class</td>
+          <td>&lt;address&gt;Webmaster: contacto@ejemplo.com&lt;/address&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      El uso de &lt;menu&gt; es sobre todo experimental y se mantiene por cuestiones de compatibilidad.  
+      &lt;dfn&gt; y &lt;address&gt; añaden semántica, siendo el primero ideal para glosarios o definiciones técnicas, y el segundo para datos de contacto institucionales.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="3.html">Anterior</a>|
+      <a href="4.html">Inicio</a>|
+      <a href="5.html">Siguiente</a>|
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>

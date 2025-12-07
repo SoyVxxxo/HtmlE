@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. Etiquetas de Texto y Formato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <h1>Etiquetas de Texto y Formato</h1>
+    <nav class="toc">
+      <ul>
+        <li><a href="index.html">1</a></li>
+        <li><a href="2.html" class="active">2</a></li>
+        <li><a href="3.html">3</a></li>
+        <li><a href="4.html">4</a></li>
+        <li><a href="5.html">5</a></li>
+        <li><a href="6.html">6</a></li>
+        <li><a href="7.html">7</a></li>
+        <li><a href="8.html">8</a></li>
+        <li><a href="9.html">9</a></li>
+        <li><a href="10.html">10</a></li>
+        <li><a href="11.html">11</a></li>
+        <li><a href="12.html">12</a></li>
+        <li><a href="13.html">13</a></li>
+        <li><a href="14.html">14</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>2. Etiquetas de Texto y Formato</h2>
+    <p>
+      Estas etiquetas permiten manipular, jerarquizar y enriquecer el texto, dotando de semántica y estilo al contenido visual.
+    </p>
+
+    <h3>2.1 Encabezados y Párrafos</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>&lt;h1&gt;-&lt;h6&gt;</td>
+          <td>Encabezados de nivel 1 a 6</td>
+          <td>id, class</td>
+          <td>&lt;h1&gt;Título Principal&lt;/h1&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;p&gt;</td>
+          <td>Párrafo de texto</td>
+          <td>id, class</td>
+          <td>&lt;p&gt;Este es un párrafo.&lt;/p&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;br&gt;</td>
+          <td>Salto de línea</td>
+          <td>(vacía)</td>
+          <td>&lt;br&gt;</td>
+        </tr>
+        <tr>
+          <td>&lt;hr&gt;</td>
+          <td>Línea horizontal de separación</td>
+          <td>id, class</td>
+          <td>&lt;hr&gt;</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      El sistema de encabezados organiza jerárquicamente la información y es clave para la accesibilidad y el SEO.
+      El &lt;br&gt; es útil en casos puntuales para saltos de línea, aunque debe evitarse para separar grandes bloques de contenido.
+      &lt;hr&gt; es ideal para reconocer divisiones temáticas.
+    </p>
+
+    <h3>2.2 Formato de Texto</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Etiqueta</th>
+          <th>Función</th>
+          <th>Atributos Comunes</th>
+          <th>Sintaxis de Ejemplo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>&lt;b&gt;</td><td>Texto en negrita sin énfasis semántico</td><td>id, class</td><td>&lt;b&gt;Importante&lt;/b&gt;</td></tr>
+        <tr><td>&lt;strong&gt;</td><td>Texto enfatizado/semanáticamente fuerte</td><td>id, class</td><td>&lt;strong&gt;Atención&lt;/strong&gt;</td></tr>
+        <tr><td>&lt;i&gt;</td><td>Texto en cursiva sin énfasis semántico</td><td>id, class</td><td>&lt;i&gt;Palabra extranjera&lt;/i&gt;</td></tr>
+        <tr><td>&lt;em&gt;</td><td>Énfasis moderado (en cursiva)</td><td>id, class</td><td>&lt;em&gt;Muy relevante&lt;/em&gt;</td></tr>
+        <tr><td>&lt;mark&gt;</td><td>Resaltar texto</td><td>id, class</td><td>&lt;mark&gt;Resaltado&lt;/mark&gt;</td></tr>
+        <tr><td>&lt;small&gt;</td><td>Texto de menor tamaño</td><td>id, class</td><td>&lt;small&gt;Nota&lt;/small&gt;</td></tr>
+        <tr><td>&lt;del&gt;</td><td>Texto tachado (eliminado)</td><td>id, class</td><td>&lt;del&gt;Borrado&lt;/del&gt;</td></tr>
+        <tr><td>&lt;ins&gt;</td><td>Texto subrayado (insertado/agregado)</td><td>id, class</td><td>&lt;ins&gt;Nuevo&lt;/ins&gt;</td></tr>
+        <tr><td>&lt;sub&gt;</td><td>Subíndice</td><td>id, class</td><td>&lt;sub&gt;subíndice&lt;/sub&gt;</td></tr>
+        <tr><td>&lt;sup&gt;</td><td>Superíndice</td><td>id, class</td><td>&lt;sup&gt;superíndice&lt;/sup&gt;</td></tr>
+        <tr><td>&lt;abbr&gt;</td><td>Abreviación</td><td>title, id, class</td><td>&lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt;</td></tr>
+        <tr><td>&lt;cite&gt;</td><td>Cita de una fuente</td><td>id, class</td><td>&lt;cite&gt;El Quijote&lt;/cite&gt;</td></tr>
+        <tr><td>&lt;q&gt;</td><td>Cita corta en línea</td><td>cite, id, class</td><td>&lt;q cite="https://libro.com"&gt;Texto&lt;/q&gt;</td></tr>
+        <tr><td>&lt;blockquote&gt;</td><td>Bloque de cita larga</td><td>cite, id, class</td><td>&lt;blockquote cite="https://..."&gt;Texto largo citado&lt;/blockquote&gt;</td></tr>
+        <tr><td>&lt;code&gt;</td><td>Texto con formato de código</td><td>id, class</td><td>&lt;code&gt;console.log("Hola")&lt;/code&gt;</td></tr>
+        <tr><td>&lt;pre&gt;</td><td>Texto preformateado (mantiene espacios y saltos)</td><td>id, class</td><td>&lt;pre&gt;Texto exacto&lt;/pre&gt;</td></tr>
+        <tr><td>&lt;kbd&gt;</td><td>Entrada del teclado</td><td>id, class</td><td>&lt;kbd&gt;Ctrl + C&lt;/kbd&gt;</td></tr>
+        <tr><td>&lt;samp&gt;</td><td>Salida de ejemplo</td><td>id, class</td><td>&lt;samp&gt;Error 404&lt;/samp&gt;</td></tr>
+        <tr><td>&lt;var&gt;</td><td>Variable de programación o matemática</td><td>id, class</td><td>&lt;var&gt;x&lt;/var&gt;</td></tr>
+      </tbody>
+    </table>
+
+    <p>
+      El adecuado uso de etiquetas de formato permite una estructura semántica robusta y mejora la legibilidad y el SEO del documento.
+      Por ejemplo, &lt;strong&gt; es reconocido por lectores de pantalla como texto importante, mientras que &lt;b&gt; solo cambia el estilo visual.
+    </p>
+  </div>
+
+  <footer>
+    <nav>
+      |
+      <a href="index.html">Anterior</a>|
+      <a href="2.html">Inicio</a>|
+      <a href="3.html">Siguiente</a>|
+    </nav>
+    <p>&copy; 2025 Manual HTML - Proyecto Educativo</p>
+  </footer>
+</body>
+</html>
